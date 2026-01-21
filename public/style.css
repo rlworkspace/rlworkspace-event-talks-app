@@ -1,0 +1,100 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+main {
+    padding: 1rem;
+    max-width: 800px;
+    margin: auto;
+}
+
+.search-container {
+    margin-bottom: 2rem;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.schedule-container .talk {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.schedule-container .talk h2 {
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.schedule-container .talk .speakers {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.schedule-container .talk .category {
+    margin-bottom: 1rem;
+}
+
+.schedule-container .talk .category span {
+    background: #333;
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    margin-right: 0.5rem;
+}
+
+.schedule-container .break {
+    text-align: center;
+    font-weight: bold;
+    color: #777;
+    margin: 2rem 0;
+}
+.time-slot {
+    display: flex;
+    margin-bottom: 1rem;
+  }
+  
+  .time {
+    width: 100px;
+    font-weight: bold;
+    color: #333;
+    flex-shrink: 0;
+  }
+  
+  .talk {
+    flex-grow: 1;
+  }
+  
+  .break {
+    flex-grow: 1;
+    text-align: center;
+    padding: 1rem;
+    font-style: italic;
+  }
+  
